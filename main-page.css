@@ -1,0 +1,37 @@
+header div{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+header div a{
+    text-decoration: none;
+    color: black;
+}   
+header div input{
+    width: 30%;
+    height: 40px;
+}
+.banner{
+    display: grid;
+    grid-template-columns: 40% 32%;
+    align-items: center;
+    box-shadow: 0 0 20px rgb(226, 31, 96);
+    justify-content: center;
+    margin: 30px;
+}
+.categories>div:last-child{
+    display:flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+footer{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(4, 22%);
+    justify-content: space-evenly;
+    text-align: center;
+}
+footer div:nth-child(2) a,footer div:nth-child(3) a{
+    color: gray;
+    text-decoration: none;
+}
